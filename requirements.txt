@@ -4,3 +4,11 @@ fastapi>=0.110
 uvicorn[standard]>=0.29
 pytest>=8.0
 python-dotenv>=1.0
+
+# --- Phase 2: PDF / vector / text / OCR / OpenCV extraction ---
+pymupdf>=1.24          # PDF-native vector + text extraction (fitz)
+pytesseract>=0.3.10     # OCR fallback (requires the tesseract binary on PATH)
+Pillow>=10.0            # raster image handling
+opencv-python-headless>=4.9  # line/contour/geometry evidence
+numpy>=1.26
+reportlab>=4.1          # test-only: synthesizing fixture PDFs
